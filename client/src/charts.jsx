@@ -1,4 +1,4 @@
-
+/* oxlint-disable react/only-export-components */
 import { Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
 export const card = "rounded-xl border border-slate-200 p-4 dark:border-slate-800";
